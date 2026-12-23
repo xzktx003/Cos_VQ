@@ -33,3 +33,6 @@ experiments/results/**/logs/
 *.egg-info/
 pytest-of-*/
 torchinductor_*/
+
+# Experimental results
+experiments/results/
